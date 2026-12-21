@@ -23,10 +23,6 @@ const OUT_TARGET_MS: usize = 60;
 const REOPEN_DELAY: Duration = Duration::from_millis(500);
 
 pub fn host() -> cpal::Host {
-    #[cfg(target_os = "linux")]
-    if let Ok(h) = cpal::host_from_id(cpal::HostId::Alsa) {
-        return h;
-    }
     cpal::default_host()
 }
 

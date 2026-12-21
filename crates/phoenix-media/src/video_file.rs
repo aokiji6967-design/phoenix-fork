@@ -240,10 +240,6 @@ fn output_config(dev: &cpal::Device) -> Option<cpal::SupportedStreamConfig> {
 }
 
 fn alsa_host() -> cpal::Host {
-    #[cfg(target_os = "linux")]
-    if let Ok(h) = cpal::host_from_id(cpal::HostId::Alsa) {
-        return h;
-    }
     cpal::default_host()
 }
 
