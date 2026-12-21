@@ -1,9 +1,11 @@
 name: CI
 
-# Runs only on demand (Actions tab -> CI -> Run workflow) to save Actions minutes.
+# Runs on pushes to main (Actions tab -> Actions -> CI) to track build health.
 # Full verification happens locally; the release workflow builds on version tags.
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
 
 permissions:
   contents: read
