@@ -17,7 +17,7 @@ reqwest = { version = "0.12", default-features = false, features = ["rustls-tls"
 wreq = { version = "=6.0.0-rc.31", default-features = false, features = ["tokio-rt", "webpki-roots", "gzip", "brotli", "deflate", "zstd", "stream"], optional = true }
 wreq-util = { version = "=3.0.0-rc.14", default-features = false, features = ["emulation", "tokio-rt"], optional = true }
 tokio = { version = "1", features = ["rt", "rt-multi-thread", "macros", "sync", "time", "net", "io-util"] }
-tokio-tungstenite = { version = "0.28", features = ["rustls-tls-webpki-roots"] }
+tokio-tungstenite = { version = "0.30", features = ["rustls-tls-webpki-roots"] }
 futures-util = { version = "0.3", default-features = false, features = ["sink", "std"] }
 flate2 = "1"
 zstd-safe = { version = "7", default-features = false, features = ["std"] }
